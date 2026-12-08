@@ -1,15 +1,14 @@
 
 # HeartBeat: Gesture-Controlled Audio
 
-A touchless music player on an STM32. Swipe to play, pause, skip and change volume, while a 16×16 LED matrix pulses to the music.
+A touchless STM32 music player with gesture controls, an album-art display, FFT light visualizations and mood lighting that pulses to the beat.
 
 Built for EECS 373 (Embedded System Design) at the University of Michigan.
 
-**Demo video and poster:** [shaniya.me/#eecs373](https://shaniya.me/#eecs373)
-
+**Demo video and poster:** (https://shaniyat.netlify.app/#eecs373)
 ## Why
 
-Traditional audio controls need physical contact, which is a problem when you're multitasking or have limited hand mobility. HeartBeat is controlled entirely by gestures, with lights that match the pace and mood of each song.
+Traditional audio controls need physical contact, which is a problem when you're multitasking or have limited hand mobility. HeartBeat is a hands-free music player on an STM32 that you control by swiping, with lights that match the pace and mood of each song.
 
 ## How it works
 
